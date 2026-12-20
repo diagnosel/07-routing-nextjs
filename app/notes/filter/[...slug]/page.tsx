@@ -6,7 +6,7 @@ import {
 import { fetchNotes } from '@/lib/api';
 import { notFound } from 'next/navigation';
 import { NOTE_TAGS } from '@/types/note';
-import NotesClient from '../../Notes.client';
+import NotesClient from './Notes.client';
 
 export const dynamic = 'force-dynamic';
 

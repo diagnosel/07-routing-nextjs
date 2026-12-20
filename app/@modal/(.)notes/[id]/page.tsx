@@ -1,5 +1,5 @@
 import { fetchNoteById } from '@/lib/api';
-import NotePreviewModal from './NotePreviewModal.client';
+import NotePreviewClient from './NotePreview.client';
 import css from './NotePreview.module.css';
 import responsive from '@/app/Responsive.module.css';
 
@@ -14,7 +14,7 @@ export default async function NotePreview({
   const note = await fetchNoteById(id);
 
   return (
-    <NotePreviewModal>
+    <NotePreviewClient>
       {note ? (
         <>
           <div className={css.header}>
@@ -35,6 +35,6 @@ export default async function NotePreview({
       ) : (
         <p role="alert">Note not found.</p>
       )}
-    </NotePreviewModal>
+    </NotePreviewClient>
   );
 }

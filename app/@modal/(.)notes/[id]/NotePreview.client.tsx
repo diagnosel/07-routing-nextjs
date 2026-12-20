@@ -6,7 +6,7 @@ import Modal from '@/components/Modal/Modal';
 import css from './NotePreview.module.css';
 import responsive from '@/app/Responsive.module.css';
 
-export default function NotePreviewModal({
+export default function NotePreviewClient({
   children,
 }: {
   children: ReactNode;
