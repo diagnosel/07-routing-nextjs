@@ -27,7 +27,6 @@ npm run dev
 ## Routes
 
 - `/`: home page.
-- `/notes`: redirects to all notes.
 - `/notes/filter/all`: all notes with search and pagination.
 - `/notes/filter/Work`: notes with the Work tag. The sidebar links to all supported tags.
 - `/notes/[id]`: opens a note preview from the list or shows the full details on a direct visit.
