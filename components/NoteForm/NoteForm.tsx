@@ -4,7 +4,7 @@ import { ErrorMessage, Field, Form, Formik } from 'formik';
 import { useMutation, useQueryClient } from '@tanstack/react-query';
 import * as Yup from 'yup';
 import { NOTE_TAGS, type NewNote } from '@/types/note';
-import { createNote } from '@/lib/api';
+import { createNote } from '@/lib/api/browser';
 import css from './NoteForm.module.css';
 
 interface NoteFormProps {

@@ -2,7 +2,7 @@
 
 import { useParams } from 'next/navigation';
 import { useQuery } from '@tanstack/react-query';
-import { fetchNoteById } from '@/lib/api';
+import { fetchNoteById } from '@/lib/api/browser';
 import css from './NoteDetails.module.css';
 import responsive from '@/app/Responsive.module.css';
 

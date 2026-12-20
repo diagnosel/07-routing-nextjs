@@ -1,6 +1,5 @@
-import axios from 'axios';
 import type { Note } from '@/types/note';
-import { notehub } from './client';
+import { NoteHubError, notehub } from './client';
 
 export async function fetchNoteById(
   id: Note['id'],
@@ -15,8 +14,7 @@ export async function fetchNoteById(
     );
     return data;
   } catch (error) {
-    if (axios.isAxiosError(error) && error.response?.status === 404)
-      return null;
+    if (error instanceof NoteHubError && error.status === 404) return null;
     throw error;
   }
 }

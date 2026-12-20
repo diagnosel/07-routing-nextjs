@@ -15,10 +15,10 @@ cp .env.example .env.local
 Get a personal token from the [NoteHub API docs](https://notehub-public.goit.study/api/docs) and set it in `.env.local`:
 
 ```env
-NEXT_PUBLIC_NOTEHUB_TOKEN=your_personal_notehub_token
+NOTEHUB_TOKEN=your_personal_notehub_token
 ```
 
-Do not commit `.env.local`. The `NEXT_PUBLIC_` token is included in the browser app, so use only the course API token.
+Keep `.env.local` out of Git and set `NOTEHUB_TOKEN` in the Vercel project for deployment. The server uses the token to call NoteHub. The browser calls this app's `/api/notes` routes.
 
 ```sh
 npm run dev
